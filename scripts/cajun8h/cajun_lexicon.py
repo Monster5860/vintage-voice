@@ -192,6 +192,31 @@ LEXICON = {
     "Remi":         "Rémi",
     "Attakapas":    "Atakapa",
     "Acadie":       "Acadie",
+    # ---- waterways, boats & riverbank speech (Valdman et al., Dictionary of
+    #      Louisiana French 2010; Daigle, A Dictionary of the Cajun Language
+    #      1984; USGS GNIS place-name spellings — ear-tunable) ----
+    "pirogue":      "pirogue",        # pee-ROG — flat-bottom Cajun skiff
+    "pirogues":     "pirogues",
+    "canot":        "cano",           # ka-NO — small boat / canoe (final -t silent)
+    "canots":       "canos",
+    "chaloupe":     "chaloup",        # sha-LOOP — skiff / small boat (silent final -e)
+    "chaloupes":    "chaloups",
+    "bateau":       "bateau",         # ba-TO — boat
+    "bateaux":      "bateaux",
+    "boucane":      "boucane",        # boo-KAN — smoke / smokehouse smell
+    "boucaner":     "boucané",        # boo-ka-NAY — to smoke meat/fish
+    "levée":        "levé",           # luh-VAY — levee / raised riverbank
+    "levee":        "levé",           # ascii-typed variant
+    "côteau":       "coteau",         # ko-TO — ridge / upland strip
+    "coteaux":      "coteaux",
+    "chenal":       "chenal",         # shuh-NAL — channel / bayou cut
+    "chenaux":      "chenaux",
+    "débarcadère":  "débarcadère",    # day-bar-ka-DAIR — landing / boat launch
+    "debarcadere":  "débarcadère",
+    "barachois":    "barachois",      # ba-ra-SHWA — lagoon / inlet term in Acadian usage
+    "embarras":     "embara",         # ahm-ba-RAH — logjam / obstruction (silent final -s)
+    "Bayou Lafourche": "Bayou Lafourche", # GNIS place-name; keep bayou rhythm intact
+    "Bayou Teche":  "Bayou Tèche",    # GNIS place-name; reuse Teche -> Tèche
     # ---- Sophia's own name, the Cajun way (ear-tunable) ----
     "Sophia Elya":  "Sofia Élia",
     "Elya":         "Élia",
